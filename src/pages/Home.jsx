@@ -165,9 +165,9 @@ export default function Home(){
         </div>
         <Title />
 
-        <div className="absolute flex items-center top-80 left-[75vw] sm:top-[25vh] sm:left-[84vw] lg:top-40 lg:left-[83%]" style={{ zIndex: 50 }}>
-          <img src="/down.png" alt="three down arrows" className="w-13 md:w-[10vw] lg:w-40 xl:w-45 max-h-28 md:max-h-40 lg:max-h-72 object-contain" ref={arrowRef}/>
-          <span className="text-white font-['Bebas'] text-md sm:text-[3vw] lg:text-[4rem] tracking-[-0.3em]" style={{ writingMode: 'vertical-rl', textOrientation: 'upright'}} ref={scrollTextRef}>
+        <div className="absolute flex items-center top-80 left-[75vw] sm:top-[30vh] sm:left-[90vw] lg:top-40 lg:left-[83%]" style={{ zIndex: 50 }}>
+          <img src="/down.png" alt="three down arrows" className="w-13 sm:w-8 md:w-[10vw] lg:w-40 xl:w-45 max-h-28 md:max-h-40 lg:max-h-72 object-contain" ref={arrowRef}/>
+          <span className="text-white font-['Bebas'] text-md sm:text-sm lg:text-[4rem] tracking-[-0.3em]" style={{ writingMode: 'vertical-rl', textOrientation: 'upright'}} ref={scrollTextRef}>
             Scroll
           </span>
         </div>

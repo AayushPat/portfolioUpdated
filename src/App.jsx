@@ -17,6 +17,7 @@ const P3 = lazy(() => import('./pages/P3'));
 const P4 = lazy(() => import('./pages/P4'));
 const P5 = lazy(() => import('./pages/P5'));
 const P6 = lazy(() => import('./pages/P6'));
+const P7 = lazy(() => import('./pages/P7'));
 
 // All images to preload during the splash screen
 const IMAGES_TO_PRELOAD = [
@@ -119,6 +120,7 @@ export default function App() {
             <Route path="/p4" element={<P4 />} />
             <Route path="/p5" element={<P5 />} />
             <Route path="/p6" element={<P6 />} />
+            <Route path="/p7" element={<P7 />} />
           </Routes>
         </div>
       </Suspense>

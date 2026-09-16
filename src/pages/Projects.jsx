@@ -9,6 +9,12 @@ gsap.registerPlugin(ScrollTrigger);
 
 const projects = [
   {
+    title: 'Home Lab',
+    description: 'Coming soon.',
+    image: '/construc.png',
+    link: '/p7',
+  },
+  {
     title: 'Y86-64 Interpreter',
     description:
       'A command-line simulator written in C that parses, disassembles, and executes Y86-64 Mini-ELF binaries — implementing the full Von Neumann pipeline (fetch → decode → execute → memory → writeback) from scratch, including a built-in disassembler and single-step trace debugger.',

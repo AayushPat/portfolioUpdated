@@ -24,8 +24,8 @@ const Title = () => {
   // Shared position classes so both layers align to the same spot
   const posBase =
     "absolute lg:top-40 top-[16vh] sm:top-[20vh] md:top-[25vh] " +
-    "left-4 sm:left-auto sm:right-20 md:right-[15vw] lg:right-[19.75rem] " +
-    "text-left sm:text-right max-w-[90vw] sm:max-w-3xl";
+    "left-4 sm:left-auto sm:right-24 md:right-[15vw] lg:right-[19.75rem] " +
+    "text-left sm:text-right max-w-[90vw] sm:max-w-[55vw] md:max-w-3xl";
 
   return (
     <>
@@ -62,8 +62,8 @@ const Title = () => {
           "absolute " +
           "top-[calc(16vh+6rem)] sm:top-[calc(20vh+7.25rem)] " +
           "md:top-[calc(25vh+30vw-2.5rem)] lg:top-[calc(10rem+26vw-4.5rem)] " +
-          "left-4 sm:left-auto sm:right-20 md:right-[15vw] lg:right-[19.75rem] " +
-          "text-left sm:text-right max-w-[90vw] sm:max-w-3xl"
+          "left-4 sm:left-auto sm:right-24 md:right-[15vw] lg:right-[19.75rem] " +
+          "text-left sm:text-right max-w-[90vw] sm:max-w-[55vw] md:max-w-3xl"
         }
         style={{ zIndex: 10 }}
       >
