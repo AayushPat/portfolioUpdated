@@ -10,7 +10,8 @@ gsap.registerPlugin(ScrollTrigger);
 const projects = [
   {
     title: 'Home Lab',
-    description: 'Coming soon.',
+    description:
+      'A repurposed mini PC running Ubuntu Server and Proxmox, self-hosting Pi-hole, Jellyfin, and Immich — plus a second mini PC running Frigate for home security cameras.',
     image: '/construc.png',
     link: '/p7',
   },
