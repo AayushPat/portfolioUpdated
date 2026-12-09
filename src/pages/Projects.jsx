@@ -12,7 +12,7 @@ const projects = [
     title: 'Home Lab',
     description:
       'A repurposed mini PC running Ubuntu Server and Proxmox, self-hosting Pi-hole, Jellyfin, and Immich — plus a second mini PC running Frigate for home security cameras.',
-    image: '/construc.png',
+    image: '/homelab-tiers-website.jpg',
     link: '/p7',
   },
   {

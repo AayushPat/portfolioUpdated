@@ -22,6 +22,11 @@ export default function P7() {
       tag: "Security Camera NVR",
       desc: "Runs on a second mini PC at my dad's place with a Google Coral USB accelerator doing the object detection, so it only flags and saves clips when something's actually there instead of recording nonstop. Footage streams over the network to be stored centrally on the home lab.",
     },
+    {
+      name: "Reverse Proxy",
+      tag: "Friendly Hostnames",
+      desc: "Routes each service to its own clean hostname instead of raw IP:port combinations, so I can just type jellyfin.home or immich.home instead of memorizing which port everything runs on.",
+    },
   ];
 
   const hardware = [
@@ -34,7 +39,7 @@ export default function P7() {
 
   return (
     <main id="main-content" className="bg-black w-full min-h-screen">
-      <NavBar textColor="text-emerald-200" />
+      <NavBar textColor="text-orange-200" />
 
       {/* Header */}
       <div className="px-6 lg:px-16 pt-10 pb-8">
@@ -66,7 +71,7 @@ export default function P7() {
                 i % 2 === 0 ? "bg-white/[0.03]" : "bg-transparent"
               }`}
             >
-              <span className="text-emerald-300 text-sm font-bold w-32 shrink-0">{h.label}</span>
+              <span className="text-orange-300 text-sm font-bold w-32 shrink-0">{h.label}</span>
               <span className="text-white/60 text-sm">{h.value}</span>
             </div>
           ))}
@@ -84,7 +89,7 @@ export default function P7() {
             >
               <div className="flex items-baseline gap-3 mb-2 flex-wrap">
                 <h3 className="text-white font-['Poppins'] text-lg">{s.name}</h3>
-                <span className="text-emerald-400 font-['Poppins'] text-xs uppercase tracking-wide">
+                <span className="text-orange-400 font-['Poppins'] text-xs uppercase tracking-wide">
                   {s.tag}
                 </span>
               </div>
@@ -111,11 +116,11 @@ export default function P7() {
       <div className="px-6 lg:px-16 pb-20">
         <h2 className="text-white text-2xl lg:text-4xl font-['Poppins'] mb-6">Stack</h2>
         <div className="flex flex-wrap gap-3">
-          {["Ubuntu Server", "Proxmox VE", "Pi-hole", "Jellyfin", "Immich", "Frigate NVR", "Google Coral TPU", "Networking", "RAID / Redundant Storage"].map(
+          {["Ubuntu Server", "Proxmox VE", "Pi-hole", "Jellyfin", "Immich", "Frigate NVR", "Google Coral TPU", "Reverse Proxy", "Networking", "RAID / Redundant Storage"].map(
             (t) => (
               <span
                 key={t}
-                className="px-4 py-2 rounded-full border border-emerald-500/40 text-emerald-300 font-['Poppins'] text-sm"
+                className="px-4 py-2 rounded-full border border-orange-500/40 text-orange-300 font-['Poppins'] text-sm"
               >
                 {t}
               </span>

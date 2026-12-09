@@ -265,6 +265,16 @@ export default function Home(){
             pauseOnHover={true}
           >
           <Card>
+            <Link to="/p7">
+              <h3 className='font-[quick] text-4xl flex items-center justify-center bg-gradient-to-t from-orange-200 to-transparent opacity-45 w-full h-[9vh] sm:h-[14vh] md:h-[7vw] border-2'>
+              Home Lab</h3>
+              <p className='text-center pt-6 font-[Poppins]'>
+                A repurposed mini PC running Ubuntu Server and Proxmox, self-hosting Pi-hole, Jellyfin, and Immich —
+                plus a second mini PC running Frigate for home security cameras.</p>
+              <img src="/homelab-tiers-website.jpg" alt="Home lab self-hosting infrastructure overview" className='w-full mt-[4vh] m-7' />
+            </Link>
+          </Card>
+          <Card>
             <Link to="/p5">
               <h3 className='font-[quick] text-4xl flex items-center justify-center bg-gradient-to-t from-blue-200 to-transparent opacity-45 w-full h-[9vh] sm:h-[14vh] md:h-[7vw] border-2'>
               Wake Up</h3>
